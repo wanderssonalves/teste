@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meus Resgates</title>
+  <link rel="stylesheet" href="resgates.css" />
+</head>
+<body>
+
+  <div class="wrapper">
+    <div class="phone">
+
+      <!-- Watermark -->
+      <div class="watermark">
+        <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="wm7" x="0" y="0" width="120" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+              <text x="0" y="20" font-size="10" fill="#c4bfb5" opacity="0.3" font-family="sans-serif">Recife GO</text>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#wm7)"/>
+        </svg>
+      </div>
+
+      <div class="phone-content">
+
+        <!-- Header -->
+        <div class="header">
+          <button class="btn-voltar">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M10 3L5 8l5 5" stroke="#3d2408" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <p class="header-title">Meus Resgates</p>
+          <div class="header-qr">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <rect x="2" y="2" width="5" height="5" rx="1" fill="#fff"/>
+              <rect x="9" y="2" width="5" height="5" rx="1" fill="#fff"/>
+              <rect x="2" y="9" width="5" height="5" rx="1" fill="#fff"/>
+              <rect x="11" y="11" width="2" height="2" fill="#fff"/>
+              <rect x="9" y="9" width="2" height="2" fill="#fff"/>
+              <rect x="13" y="9" width="2" height="2" fill="#fff"/>
+              <rect x="9" y="13" width="2" height="2" fill="#fff"/>
+              <rect x="13" y="13" width="2" height="2" fill="#fff"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Seção: Códigos ativos -->
+        <p class="secao-label">CÓDIGOS ATIVOS</p>
+
+        <!-- Card ativo 1: Tapioca -->
+        <div class="card-resgate" id="card1">
+          <div class="card-resgate__info">
+            <div class="card-resgate__img">
+              <svg width="52" height="52" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+                <rect width="52" height="52" fill="#d4956a"/>
+                <ellipse cx="26" cy="34" rx="20" ry="12" fill="#f0e0c8"/>
+                <ellipse cx="26" cy="29" rx="15" ry="9" fill="#fef0e0"/>
+                <circle cx="20" cy="27" r="3" fill="#e74c3c" opacity="0.8"/>
+                <circle cx="32" cy="27" r="3" fill="#27ae60" opacity="0.8"/>
+              </svg>
+            </div>
+            <div class="card-resgate__texto">
+              <p class="card-resgate__nome">Tapioca Clássica</p>
+              <p class="card-resgate__pedido">Pedido #A3F92</p>
+              <p class="card-resgate__validade">Válido até 20/04/2026</p>
+            </div>
+            <button class="btn-utilizar" id="btn1" onclick="mostrarCodigo(1)">Utilizar Código</button>
+          </div>
+
+          <!-- Código expandido -->
+          <div class="codigo-expandido" id="codigo1">
+            <p class="codigo-expandido__label">CÓDIGO DO CUPOM</p>
+            <div class="codigo-expandido__box">
+              <p class="codigo-expandido__valor">RCFXP05</p>
+            </div>
+            <p class="codigo-expandido__hint">Apresente este código no estabelecimento para obter o desconto de <strong>R$ 5,00</strong>.</p>
+            <div class="codigo-expandido__acoes">
+              <button class="btn-copiar" id="copia1" onclick="copiarCodigo('RCFXP05', 'copia1')">Copiar código</button>
+              <button class="btn-fechar-codigo" onclick="fecharCodigo(1)">Fechar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card ativo 2: Vaso -->
+        <div class="card-resgate" id="card2" style="margin-bottom:20px;">
+          <div class="card-resgate__info">
+            <div class="card-resgate__img">
+              <svg width="52" height="52" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+                <rect width="52" height="52" fill="#b8a090"/>
+                <path d="M20 44 Q18 30 19 18 Q21 10 26 8 Q31 10 33 18 Q34 30 32 44 Z" fill="#d4a870"/>
+                <path d="M21 40 Q19 28 20 18 Q22 12 26 10 Q30 12 32 18 Q33 28 31 40" fill="none" stroke="#c4843a" stroke-width="1" stroke-dasharray="2,2"/>
+                <rect x="22" y="41" width="8" height="3" rx="1.5" fill="#8b5e2a"/>
+              </svg>
+            </div>
+            <div class="card-resgate__texto">
+              <p class="card-resgate__nome">Vaso de Cerâmica</p>
+              <p class="card-resgate__pedido">Pedido #B7C21</p>
+              <p class="card-resgate__validade">Válido até 25/04/2026</p>
+            </div>
+            <button class="btn-utilizar" id="btn2" onclick="mostrarCodigo(2)">Utilizar Código</button>
+          </div>
+
+          <!-- Código expandido -->
+          <div class="codigo-expandido" id="codigo2">
+            <p class="codigo-expandido__label">CÓDIGO DO CUPOM</p>
+            <div class="codigo-expandido__box">
+              <p class="codigo-expandido__valor">RCFXP15</p>
+            </div>
+            <p class="codigo-expandido__hint">Apresente este código no estabelecimento para obter o desconto de <strong>R$ 15,00</strong>.</p>
+            <div class="codigo-expandido__acoes">
+              <button class="btn-copiar" id="copia2" onclick="copiarCodigo('RCFXP15', 'copia2')">Copiar código</button>
+              <button class="btn-fechar-codigo" onclick="fecharCodigo(2)">Fechar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seção: Códigos usados -->
+        <p class="secao-label secao-label--usados">CÓDIGOS USADOS</p>
+
+        <!-- Card usado 1 -->
+        <div class="card-resgate card-resgate--usado">
+          <div class="card-resgate__info">
+            <div class="card-resgate__img card-resgate__img--usado">
+              <svg width="52" height="52" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+                <rect width="52" height="52" fill="#d4956a"/>
+                <ellipse cx="26" cy="34" rx="20" ry="12" fill="#f0e0c8"/>
+                <ellipse cx="26" cy="29" rx="15" ry="9" fill="#fef0e0"/>
+                <circle cx="20" cy="27" r="3" fill="#e74c3c" opacity="0.8"/>
+                <circle cx="32" cy="27" r="3" fill="#27ae60" opacity="0.8"/>
+              </svg>
+            </div>
+            <div class="card-resgate__texto">
+              <p class="card-resgate__nome card-resgate__nome--usado">Tapioca Clássica</p>
+              <p class="card-resgate__pedido card-resgate__pedido--usado">Pedido #A3F92</p>
+              <p class="card-resgate__validade card-resgate__validade--usado">Consumido em 10/04/2026</p>
+            </div>
+            <div class="check-usado">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M3 7l3 3 5-5" stroke="#27ae60" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card usado 2 -->
+        <div class="card-resgate card-resgate--usado">
+          <div class="card-resgate__info">
+            <div class="card-resgate__img card-resgate__img--usado">
+              <svg width="52" height="52" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+                <rect width="52" height="52" fill="#b8a090"/>
+                <path d="M20 44 Q18 30 19 18 Q21 10 26 8 Q31 10 33 18 Q34 30 32 44 Z" fill="#d4a870"/>
+                <rect x="22" y="41" width="8" height="3" rx="1.5" fill="#8b5e2a"/>
+              </svg>
+            </div>
+            <div class="card-resgate__texto">
+              <p class="card-resgate__nome card-resgate__nome--usado">Vaso de Cerâmica</p>
+              <p class="card-resgate__pedido card-resgate__pedido--usado">Pedido #B7C21</p>
+              <p class="card-resgate__validade card-resgate__validade--usado">Consumido em 10/04/2026</p>
+            </div>
+            <div class="check-usado">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M3 7l3 3 5-5" stroke="#27ae60" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="resgates.js"></script>
+</body>
+</html>
