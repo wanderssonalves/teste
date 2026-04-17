@@ -1,0 +1,280 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #e8e4df;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  font-family: sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.phone {
+  width: 360px;
+  background: #f0eeea;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  position: relative;
+}
+
+.watermark {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.phone-content {
+  position: relative;
+  z-index: 1;
+  padding: 20px 16px 28px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.header-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #2a1f12;
+}
+
+.btn-voltar {
+  width: 34px;
+  height: 34px;
+  background: #fff;
+  border: 0.5px solid #e0dbd5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.header-qr {
+  width: 34px;
+  height: 34px;
+  background: #3d2408;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Seção labels */
+.secao-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #2a1f12;
+  letter-spacing: 0.3px;
+  margin-bottom: 10px;
+}
+
+.secao-label--usados {
+  color: #888;
+  margin-top: 10px;
+}
+
+/* Card de resgate */
+.card-resgate {
+  background: #fff;
+  border-radius: 14px;
+  border: 0.5px solid #e0dbd5;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.card-resgate--usado {
+  background: #f0ece8;
+}
+
+.card-resgate__info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+}
+
+.card-resgate__img {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.card-resgate__img--usado {
+  filter: grayscale(60%);
+}
+
+.card-resgate__texto {
+  flex: 1;
+}
+
+.card-resgate__nome {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2a1f12;
+  margin-bottom: 2px;
+}
+
+.card-resgate__nome--usado {
+  color: #888;
+}
+
+.card-resgate__pedido {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+.card-resgate__pedido--usado {
+  color: #aaa;
+}
+
+.card-resgate__validade {
+  font-size: 11px;
+  color: #c4843a;
+  font-weight: 600;
+}
+
+.card-resgate__validade--usado {
+  color: #aaa;
+  font-weight: 400;
+}
+
+/* Botão utilizar */
+.btn-utilizar {
+  background: #3d2408;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.btn-utilizar:hover {
+  background: #5a3510;
+}
+
+/* Check usado */
+.check-usado {
+  width: 26px;
+  height: 26px;
+  background: #e0dbd5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Código expandido */
+.codigo-expandido {
+  display: none;
+  background: #fef3e2;
+  border-top: 0.5px solid #f0d49a;
+  padding: 14px 16px;
+}
+
+.codigo-expandido.ativo {
+  display: block;
+}
+
+.codigo-expandido__label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #a86830;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.codigo-expandido__box {
+  background: #fff;
+  border-radius: 10px;
+  border: 1.5px dashed #c4843a;
+  padding: 12px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.codigo-expandido__valor {
+  font-size: 26px;
+  font-weight: 700;
+  color: #3d2408;
+  letter-spacing: 4px;
+}
+
+.codigo-expandido__hint {
+  font-size: 11px;
+  color: #7a5c1e;
+  text-align: center;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.codigo-expandido__acoes {
+  display: flex;
+  gap: 8px;
+}
+
+/* Botão copiar */
+.btn-copiar {
+  flex: 1;
+  background: #3d2408;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-copiar:hover {
+  background: #5a3510;
+}
+
+.btn-copiar.copiado {
+  background: #27ae60;
+}
+
+/* Botão fechar código */
+.btn-fechar-codigo {
+  flex: 1;
+  background: #fff;
+  color: #3d2408;
+  border: 0.5px solid #c8b89a;
+  border-radius: 8px;
+  padding: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-fechar-codigo:hover {
+  background: #f5f0eb;
+}
